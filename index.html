@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Formación en dermocosmética aplicada en medicina estética." />
+    <title>Elevate | Dermocosmética aplicada</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <section class="hero">
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <img class="hero-logo" src="sources/icons/logo-elevate.svg" alt="Elevate" />
+            <h1>Dermocosmética<br />aplicada en<br />medicina estética</h1>
+            <p class="hero-highlight">
+              <span>Abierto a perfiles del área estética,</span><br />
+              <span>bienestar y salud.</span>
+            </p>
+            <p class="certificate">Certificado</p>
+            <p class="hero-question">¿Quieres empezar o fortalecer tu<br />camino en estética?</p>
+            <p class="hero-note">Puedes iniciar tu formación con o sin experiencia.</p>
+          </div>
+
+          <form class="lead-form" id="asesoria">
+            <header class="form-heading">
+              <h2>¡Déjanos tus datos!</h2>
+              <p>Te orientamos en el proceso.</p>
+            </header>
+
+            <label class="sr-only" for="nombre">Nombre</label>
+            <input id="nombre" required name="nombre" placeholder="Nombre" autocomplete="given-name" />
+
+            <label class="sr-only" for="apellido">Apellido</label>
+            <input id="apellido" required name="apellido" placeholder="Apellido" autocomplete="family-name" />
+
+            <label class="sr-only" for="correo">Correo electrónico</label>
+            <input id="correo" required type="email" name="correo" placeholder="Correo electrónico" autocomplete="email" />
+
+            <label class="phone-field" for="telefono">
+              <span class="sr-only">Número de contacto</span>
+              <img src="sources/icons/bandera-colombia.png" alt="Colombia" />
+              <span class="phone-prefix" aria-hidden="true">+57⌄</span>
+              <input id="telefono" required type="tel" name="telefono" placeholder="Número de contacto" autocomplete="tel" />
+            </label>
+
+            <label class="sr-only" for="programa">Programa de interés</label>
+            <select id="programa" required name="programa">
+              <option value="" disabled selected>Programa de interés</option>
+              <option value="dermocosmetica">Dermocosmética aplicada</option>
+              <option value="estetica-integral">Estética integral</option>
+            </select>
+
+            <label class="sr-only" for="sede">Sede de preferencia</label>
+            <select id="sede" required name="sede">
+              <option value="" disabled selected>Sede de preferencia</option>
+              <option value="bogota">Bogotá</option>
+              <option value="medellin">Medellín</option>
+              <option value="cali">Cali</option>
+            </select>
+
+            <button type="submit">RECIBIR ASESORÍA</button>
+            <p class="form-success" role="status" aria-live="polite" hidden>¡Gracias! Pronto te contactaremos.</p>
+          </form>
+        </div>
+      </section>
+
+      <section class="course-section">
+        <div class="course-grid">
+          <div class="course-copy">
+            <h2>¿Por qué este<br />curso es para ti?</h2>
+            <p>Porque aprender estética no es solo estudiar: es practicar en<br class="desktop-only" /> entornos reales.</p>
+            <p>
+              En este <strong>entrenamiento intensivo</strong> entrenarás con las mismas<br class="desktop-only" />
+              tecnologías, desarrollando habilidades técnicas, criterio<br class="desktop-only" />
+              profesional y mayor seguridad para ejercer.
+            </p>
+            <div class="included-box">
+              <h3>Todo con:</h3>
+              <ul>
+                <li>Grupos reducidos</li>
+                <li>Guía por profesionales</li>
+                <li>Facilidades de pago</li>
+                <li>Acceso prioritario a vacantes en sedes BodyBrite</li>
+              </ul>
+            </div>
+          </div>
+          <div class="course-visual">
+            <img src="sources/images/imagen-nivel-1.png" alt="Práctica de dermocosmética en un entorno profesional" />
+          </div>
+        </div>
+
+        <button class="formation-cta" type="button">EMPEZAR MI FORMACIÓN</button>
+
+        <section class="benefits" aria-labelledby="benefits-title">
+          <h2 id="benefits-title">¿Por qué formarte<br />con nosotros?</h2>
+          <div class="benefits-grid">
+            <article class="benefit-card">
+              <img src="sources/icons/icono-entorno.svg" alt="" />
+              <h3>Entorno<br />profesional</h3>
+              <p>Fórmate en centros BodyBrite.</p>
+            </article>
+            <article class="benefit-card">
+              <img src="sources/icons/icono-practica.svg" alt="" />
+              <h3>Práctica<br />supervisada</h3>
+              <p>Aprende con la guía de nuestros expertos.</p>
+            </article>
+            <article class="benefit-card">
+              <img src="sources/icons/icono-experiencia.svg" alt="" />
+              <h3>Experiencia<br />aplicada</h3>
+              <p>Metodología enfocada al desarrollo práctico.</p>
+            </article>
+            <article class="benefit-card">
+              <img src="sources/icons/icono-respaldo.svg" alt="" />
+              <h3>Respaldo</h3>
+              <p>Más de 30 sedes respaldan nuestra experiencia.</p>
+            </article>
+          </div>
+          <img class="benefits-watermark" src="sources/icons/logo-elevate.svg" alt="" aria-hidden="true" />
+        </section>
+      </section>
+
+      <footer>
+        <div class="footer-top">
+          <img class="footer-logo" src="sources/icons/logo-elevate.svg" alt="Elevate" />
+          <div class="socials">
+            <span>SÍGUENOS</span>
+            <a href="https://www.facebook.com/" target="_blank" rel="noreferrer" aria-label="Facebook">
+              <img src="sources/icons/icono-facebook.svg" alt="" />
+            </a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noreferrer" aria-label="Instagram">
+              <img src="sources/icons/icono-instagram.svg" alt="" />
+            </a>
+          </div>
+        </div>
+        <div class="footer-line"></div>
+        <p class="copyright">© 2026 Elevate&nbsp; ·Todos los derechos reservados</p>
+      </footer>
+    </main>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>

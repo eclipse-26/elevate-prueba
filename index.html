@@ -23,7 +23,7 @@
             <p class="hero-note">Puedes iniciar tu formación con o sin experiencia.</p>
           </div>
 
-          <form class="lead-form" id="asesoria">
+          <form class="lead-form" id="asesoria" action="send-email.php" method="post" accept-charset="UTF-8">
             <header class="form-heading">
               <h2>¡Déjanos tus datos!</h2>
               <p>Te orientamos en el proceso.</p>
@@ -60,8 +60,13 @@
               <option value="cali">Cali</option>
             </select>
 
-            <button type="submit">RECIBIR ASESORÍA</button>
-            <p class="form-success" role="status" aria-live="polite" hidden>¡Gracias! Pronto te contactaremos.</p>
+            <div class="form-trap" aria-hidden="true">
+              <label for="website">No completar este campo</label>
+              <input id="website" name="website" type="text" tabindex="-1" autocomplete="off" />
+            </div>
+
+            <button type="submit" aria-describedby="form-status">RECIBIR ASESORÍA</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite" hidden></p>
           </form>
         </div>
       </section>

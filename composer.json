@@ -1,0 +1,13 @@
+{
+  "name": "elevate/landing-page",
+  "description": "Landing page Elevate con envío SMTP desde Hostinger",
+  "type": "project",
+  "require": {
+    "php": ">=8.1",
+    "phpmailer/phpmailer": "^7.1"
+  },
+  "config": {
+    "optimize-autoloader": true,
+    "sort-packages": true
+  }
+}

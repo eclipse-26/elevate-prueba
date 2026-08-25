@@ -5,3 +5,9 @@
 #files
 AGENTS.md
 design-qa.md
+
+# Configuración privada y dependencias instaladas en el servidor
+/private/email.php
+
+#access
+.access

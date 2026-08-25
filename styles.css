@@ -134,8 +134,17 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .lead-form button { height: 48px; margin: 5px 2px 0; font-size: 21px; }
 .lead-form button:hover, .formation-cta:hover { filter: brightness(.94); }
 .lead-form button:active, .formation-cta:active { transform: translateY(1px); }
+.lead-form button:disabled { cursor: wait; filter: saturate(.72); opacity: .78; }
 
-.form-success {
+.form-trap {
+  position: absolute !important;
+  left: -10000px !important;
+  width: 1px !important;
+  height: 1px !important;
+  overflow: hidden !important;
+}
+
+.form-status {
   position: absolute;
   left: 24px;
   right: 24px;
@@ -146,6 +155,9 @@ button, a { -webkit-tap-highlight-color: transparent; }
   font-size: 12px;
   font-weight: 700;
 }
+
+.form-status.is-success { color: #20838a; }
+.form-status.is-error { color: #a63333; }
 
 .course-section { padding: 42px 0 86px; overflow: hidden; }
 .course-grid { position: relative; left: -8px; width: min(1280px, calc(100% - 142px)); min-height: 570px; margin: 0 auto; display: grid; grid-template-columns: 53% 47%; }
